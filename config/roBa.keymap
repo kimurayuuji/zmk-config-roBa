@@ -30,11 +30,6 @@
     combos {
         compatible = "zmk,combos";
 
-        equal {
-            bindings = <&kp EQUAL>;
-            key-positions = <33 32>;
-        };
-
         f13 {
             bindings = <&kp F13>;
             key-positions = <13 12>;
